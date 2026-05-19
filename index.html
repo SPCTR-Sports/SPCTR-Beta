@@ -6,55 +6,61 @@
   <title>SPCTR // Creator Portal — May 19 Pilot Session Mockups</title>
   <style>
     :root {
-      --bg: #0a0a0a;
-      --panel: #111111;
-      --border: #2a2a2a;
-      --text: #e8e8e8;
-      --muted: #8a8a8a;
-      --accent: #ffd400;
-      --green: #4ade80;
-      --red: #ef4444;
+      --bg: #0F0F23;
+      --panel: #1A1A2E;
+      --border: rgba(255,255,255,0.08);
+      --text: #FFFFFF;
+      --muted: #A1A1AA;
+      --violet: #8B5CF6;
+      --gold: #F5A623;
+      --rose: #F43F5E;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: "Manrope", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.5;
     }
     .mono {
-      font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-family: "JetBrains Mono", ui-monospace, Menlo, monospace;
       font-size: 12px;
       letter-spacing: 0.04em;
     }
-    .container { max-width: 1400px; margin: 0 auto; padding: 32px 24px 96px; }
+    .container { max-width: 1600px; margin: 0 auto; padding: 32px 24px 96px; }
     header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
     .eyebrow { color: var(--muted); text-transform: uppercase; font-size: 11px; letter-spacing: 0.12em; }
-    h1 { font-size: 32px; margin: 8px 0 4px; font-weight: 600; }
+    h1 { font-size: 32px; margin: 8px 0 4px; font-weight: 700; }
     .subtitle { color: var(--muted); font-size: 15px; }
     .pill {
       display: inline-block;
       padding: 4px 10px;
-      border: 1px solid var(--accent);
-      color: var(--accent);
+      border: 1px solid var(--violet);
+      color: var(--violet);
       border-radius: 999px;
       font-size: 11px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
     }
     section { margin-bottom: 56px; }
-    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--muted); margin: 0 0 16px; }
-    h2 .count { color: var(--text); margin-left: 8px; }
-    .desktop-grid {
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--muted); margin: 0 0 4px; font-weight: 600; }
+    h2 .count { color: var(--text); margin-left: 8px; font-weight: 400; }
+    .section-note { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+    .pair-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .solo-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(540px, 1fr));
       gap: 24px;
     }
-    .mobile-grid {
+    .narrow-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 320px));
+      grid-template-columns: repeat(auto-fit, minmax(420px, 520px));
       gap: 24px;
       justify-content: start;
     }
@@ -79,24 +85,33 @@
       align-items: baseline;
       gap: 12px;
     }
-    figcaption .label { font-size: 14px; }
-    figcaption .meta { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; }
-    .empty {
-      border: 1px dashed var(--border);
-      padding: 32px;
-      text-align: center;
-      color: var(--muted);
-      border-radius: 6px;
+    figcaption .label { font-size: 14px; font-weight: 600; }
+    figcaption .meta { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-family: "JetBrains Mono", ui-monospace, monospace; }
+    .v-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px solid var(--violet);
+      color: var(--violet);
+      border-radius: 999px;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      margin-right: 6px;
     }
-    .empty .mono { color: var(--text); }
+    .v-badge.gold { border-color: var(--gold); color: var(--gold); }
+    .v-badge.rose { border-color: var(--rose); color: var(--rose); }
     footer {
       border-top: 1px solid var(--border);
       padding-top: 20px;
       color: var(--muted);
       font-size: 12px;
     }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: var(--violet); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    @media (max-width: 1100px) {
+      .pair-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -104,78 +119,112 @@
     <header>
       <div class="eyebrow mono">// SPCTR — CREATOR PORTAL — MAY 19 PILOT SESSION</div>
       <h1>Redesigned Creator App, walkthrough mockups</h1>
-      <div class="subtitle">For the 5-hour pilot creator session, May 19. <span class="pill">AMPLIFIED IM</span> agency-creator-first IA.</div>
+      <div class="subtitle">For the 5-hour pilot creator session, May 19. <span class="pill">AMPLIFIED IM</span> agency-creator-first IA. Side-by-side pairs where two versions exist for the Phase 3 vote.</div>
     </header>
 
     <section>
-      <h2>Desktop, the redesigned 6-tab IA <span class="count mono">6 screens</span></h2>
-      <div class="desktop-grid">
+      <h2>S1, Calendar <span class="count mono">2 versions — current week-view vs Coach-first alternative</span></h2>
+      <p class="section-note">Phase 2 walkthrough screen + Phase 3 Part B foil vote. Creators rank "which would you want to land on Monday morning."</p>
+      <div class="pair-grid">
         <figure>
-          <img src="desktop/01-calendar.png" alt="Desktop Calendar tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/01-calendar.png</div><div>Drop your Calendar mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Calendar</span><span class="meta">S1 — week view, agency-vs-personal</span></figcaption>
+          <img src="desktop/01-calendar-week.png" alt="Calendar week view" />
+          <figcaption><span><span class="v-badge">V1</span><span class="label">Calendar, week view</span></span><span class="meta">current home tab</span></figcaption>
         </figure>
         <figure>
-          <img src="desktop/02-deliverables.png" alt="Desktop Deliverables tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/02-deliverables.png</div><div>Drop your Deliverables mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Deliverables</span><span class="meta">S2 — replaces Slate, briefs central</span></figcaption>
-        </figure>
-        <figure>
-          <img src="desktop/03-coach.png" alt="Desktop Coach tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/03-coach.png</div><div>Drop your Coach mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Coach</span><span class="meta">S3 — absorbs Idea-gen + Briefing</span></figcaption>
-        </figure>
-        <figure>
-          <img src="desktop/04-analytics.png" alt="Desktop Analytics tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/04-analytics.png</div><div>Drop your Analytics mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Analytics</span><span class="meta">S4 — replaces /feedback page</span></figcaption>
-        </figure>
-        <figure>
-          <img src="desktop/05-media-kit.png" alt="Desktop Media Kit tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/05-media-kit.png</div><div>Drop your Media Kit mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Media Kit</span><span class="meta">S5 — NEW, public shareable</span></figcaption>
-        </figure>
-        <figure>
-          <img src="desktop/06-challenges.png" alt="Desktop Challenges tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/06-challenges.png</div><div>Drop your Challenges mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Challenges</span><span class="meta">S6 — kept from pilot</span></figcaption>
+          <img src="desktop/01-calendar-good-morning.png" alt="Coach-first home alternative" />
+          <figcaption><span><span class="v-badge gold">V2</span><span class="label">"Good morning, Parker" alternative</span></span><span class="meta">Phase 3 foil</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>Mobile, compressed 3-tab bottom bar <span class="count mono">3 screens</span></h2>
-      <div class="mobile-grid">
+      <h2>S2, Deliverables <span class="count mono">2 versions</span></h2>
+      <p class="section-note">Biggest IA cut to validate, briefs centerstage (was Slate, locked-by-default in pilot).</p>
+      <div class="pair-grid">
         <figure>
-          <img src="mobile/01-calendar.png" alt="Mobile Calendar tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>mobile/01-calendar.png</div><div>Drop your mobile Calendar mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Calendar</span><span class="meta">📅 mobile</span></figcaption>
+          <img src="desktop/02-deliverables-list.png" alt="Deliverables list view" />
+          <figcaption><span><span class="v-badge">V1</span><span class="label">Deliverables, brand-grouped list</span></span><span class="meta">original layout</span></figcaption>
         </figure>
         <figure>
-          <img src="mobile/02-coach.png" alt="Mobile Coach tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>mobile/02-coach.png</div><div>Drop your mobile Coach mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Coach</span><span class="meta">💬 mobile</span></figcaption>
-        </figure>
-        <figure>
-          <img src="mobile/03-briefs.png" alt="Mobile Briefs (Deliverables) tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>mobile/03-briefs.png</div><div>Drop your mobile Briefs mockup PNG here.</div></div>'" />
-          <figcaption><span class="label">Briefs</span><span class="meta">📋 mobile, replaces Deliverables</span></figcaption>
+          <img src="desktop/02-deliverables-your-briefs.png" alt="Your briefs alternative" />
+          <figcaption><span><span class="v-badge gold">V2</span><span class="label">"Your briefs" alternative</span></span><span class="meta">compact + Open in Coach</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>Phase 3 foil, Calendar home-tab alternatives (shotgun output) <span class="count mono">3 variants</span></h2>
-      <div class="desktop-grid">
+      <h2>S3, Coach <span class="count mono">2 versions — both include the 6 action cards (Plan series / Draft pitch / Get idea / Upload for AI feedback / Why underperformed / What to post Friday)</span></h2>
+      <p class="section-note">Highest-leverage screen tomorrow. Shows Idea-gen + Series + Plan + AI-feedback-tool absorbed into Coach as buttons.</p>
+      <div class="pair-grid">
         <figure>
-          <img src="foil/variant-A.png" alt="Foil Variant A, Deliverables-first home" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>foil/variant-A.png</div><div>Generated by /design-shotgun after OpenAI org verification.</div></div>'" />
-          <figcaption><span class="label">Variant A, Deliverables-first home</span><span class="meta">🥇 — for Phase 3 Part B vote</span></figcaption>
+          <img src="desktop/03-coach-v1.png" alt="Coach v1" />
+          <figcaption><span><span class="v-badge">V1</span><span class="label">Coach, chat-led layout</span></span><span class="meta">action cards in left sidebar</span></figcaption>
         </figure>
         <figure>
-          <img src="foil/variant-B.png" alt="Foil Variant B, Coach-first home" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>foil/variant-B.png</div><div>Generated by /design-shotgun after OpenAI org verification.</div></div>'" />
-          <figcaption><span class="label">Variant B, Coach-first home</span><span class="meta">🥈 — for Phase 3 Part B vote</span></figcaption>
+          <img src="desktop/03-coach-v2.png" alt="Coach v2" />
+          <figcaption><span><span class="v-badge gold">V2</span><span class="label">Coach, SPCTR Coach branded</span></span><span class="meta">named header treatment</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>S4, Analytics <span class="count mono">2 versions — standard violet/gold vs cyan exploration</span></h2>
+      <p class="section-note">Replaces /feedback page. 7.4 visits/user/month, surprise habit-formation surface. The cyan variant is off-brand per DESIGN.md, included as exploration.</p>
+      <div class="pair-grid">
+        <figure>
+          <img src="desktop/04-analytics-standard.png" alt="Analytics standard" />
+          <figcaption><span><span class="v-badge">V1</span><span class="label">Analytics, standard</span></span><span class="meta">violet + gold, DESIGN.md compliant</span></figcaption>
         </figure>
         <figure>
-          <img src="foil/variant-C.png" alt="Foil Variant C, KPI-first home" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>foil/variant-C.png</div><div>Generated by /design-shotgun after OpenAI org verification.</div></div>'" />
-          <figcaption><span class="label">Variant C, KPI-first home</span><span class="meta">🥉 — for Phase 3 Part B vote</span></figcaption>
+          <img src="desktop/04-analytics-cyan.png" alt="Analytics cyan exploration" />
+          <figcaption><span><span class="v-badge rose">V2</span><span class="label">Analytics, cyan accent</span></span><span class="meta">off-brand exploration</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>S5, Media Kit <span class="count mono">2 versions — public profile vs admin-edit view</span></h2>
+      <p class="section-note">NEW surface, public shareable, KitScore-led, agency-routed booking.</p>
+      <div class="pair-grid">
+        <figure>
+          <img src="desktop/05-media-kit-standard.png" alt="Media kit standard" />
+          <figcaption><span><span class="v-badge">V1</span><span class="label">Media kit, section-toggle view</span></span><span class="meta">admin-edit layout</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/05-media-kit-yourkit.png" alt="Your kit alternative" />
+          <figcaption><span><span class="v-badge gold">V2</span><span class="label">"Your kit" with audience profile</span></span><span class="meta">S-TIER tag + content pillars + audience</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>For the /me redistribution question <span class="count mono">2 standalone screens</span></h2>
+      <p class="section-note">If streak/XP move to the top bar and settings/identity-memory move to an avatar dropdown, the /me page goes away. These two test that distribution.</p>
+      <div class="solo-grid">
+        <figure>
+          <img src="desktop/06-top-bar-widget.png" alt="Top bar with streak and segment widget" />
+          <figcaption><span class="label">Top bar, streak + MOMENTUM gradient + 120 XP to IDENTITY</span><span class="meta">always-visible header strip</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/07-avatar-dropdown.png" alt="Avatar dropdown menu" />
+          <figcaption><span class="label">Avatar dropdown, Account + Workspace + Support</span><span class="meta">replaces /me as a tab</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Supporting screens <span class="count mono">1 detail</span></h2>
+      <div class="narrow-grid">
+        <figure>
+          <img src="desktop/98-calendar-sync-modal.png" alt="Calendar sync connect modal" />
+          <figcaption><span class="label">Calendar sync, connect modal</span><span class="meta">Google / Outlook / Apple / Notion</span></figcaption>
         </figure>
       </div>
     </section>
 
     <footer>
       <div class="mono">// PILOT SESSION — MAY 19 2026 — POWERED BY SPCTR</div>
-      <div style="margin-top: 8px;">Drop static PNGs into the matching subfolders (<code>desktop/</code>, <code>mobile/</code>, <code>foil/</code>) and the gallery picks them up automatically. Push to GitHub, enable Pages on the main branch, share the URL in <code>#may19-session-notes</code>.</div>
+      <div style="margin-top: 8px;">Mockups generated in Claude Design following the SPCTR design system in newco/strategy/_design-prompts/DESIGN.md. Hosted via GitHub Pages from SPCTR-Sports/SPCTR-Beta.</div>
     </footer>
   </div>
 </body>

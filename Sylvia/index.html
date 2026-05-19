@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPCTR // Agency OS</title>
+  <style>
+    :root {
+      --bg: #0F0F23;
+      --panel: #1A1A2E;
+      --border: rgba(255,255,255,0.08);
+      --text: #FFFFFF;
+      --muted: #A1A1AA;
+      --violet: #8B5CF6;
+      --gold: #F5A623;
+      --rose: #F43F5E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Manrope", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+    .container { max-width: 1600px; margin: 0 auto; padding: 32px 24px 96px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
+    .top-nav {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .top-nav a {
+      color: var(--muted);
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .top-nav a:hover { color: var(--violet); }
+    .top-nav a.active { color: var(--text); }
+    .top-nav .sep { color: var(--muted); }
+    .eyebrow { color: var(--muted); text-transform: uppercase; font-size: 11px; letter-spacing: 0.12em; }
+    h1 { font-size: 32px; margin: 8px 0 4px; font-weight: 700; }
+    .subtitle { color: var(--muted); font-size: 15px; max-width: 720px; }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+    }
+    section { margin-bottom: 56px; }
+    h2 { font-size: 18px; color: var(--text); margin: 0 0 6px; font-weight: 600; }
+    .section-note { color: var(--muted); font-size: 13px; margin: 0 0 16px; max-width: 720px; }
+    .pair-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .triple-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .solo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(540px, 1fr));
+      gap: 24px;
+    }
+    figure {
+      margin: 0;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #050505;
+    }
+    figcaption {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    figcaption .label { font-size: 14px; font-weight: 600; }
+    figcaption .meta { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-family: "JetBrains Mono", ui-monospace, monospace; }
+    .v-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      border-radius: 999px;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      margin-right: 6px;
+    }
+    .ask {
+      margin-top: 12px;
+      padding: 12px 16px;
+      background: rgba(245, 166, 35, 0.06);
+      border-left: 2px solid var(--gold);
+      border-radius: 4px;
+      color: var(--text);
+      font-size: 13px;
+      max-width: 720px;
+    }
+    .ask .label {
+      display: block;
+      color: var(--gold);
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    a { color: var(--violet); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 1100px) {
+      .pair-grid { grid-template-columns: 1fr; }
+      .triple-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="top-nav">
+        <a href="../">← Creator Portal</a>
+        <span class="sep">·</span>
+        <a class="active" href="./">Agency OS</a>
+      </nav>
+      <div class="eyebrow mono">// SPCTR · AGENCY OS · BUILT FOR AMPLIFIED IM</div>
+      <h1>The new agency dashboard</h1>
+      <div class="subtitle">A first look at SPCTR's Agency OS, the replacement for your current roster tooling. Some screens have three options, take a look at each and tell us which one feels right for how Amplified IM actually works.</div>
+    </header>
+
+    <section>
+      <h2>Login</h2>
+      <p class="section-note">Where you and your team sign in. Branded for Amplified IM.</p>
+      <div class="solo-grid">
+        <figure>
+          <img src="./00_Login.png" alt="Agency login screen" />
+          <figcaption><span class="label">Login</span><span class="meta">desktop</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        First-glance rating: 1 to 5, how well does this represent how Amplified IM wants to be seen by brands and your team? What's missing?
+      </div>
+    </section>
+
+    <section>
+      <h2>Roster views</h2>
+      <p class="section-note">Three ways to look at your roster. Take a look at all three, then rank by which one matches how you actually work day to day.</p>
+      <div class="triple-grid">
+        <figure>
+          <img src="./01_RosterViews_1_Table.png" alt="Roster table view" />
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Table</span></span><span class="meta">dense rows</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./01_RosterViews_2_Card.png" alt="Roster card view" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Card</span></span><span class="meta">visual, scannable</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./01_RosterViews_3_Dense.png" alt="Roster dense view" />
+          <figcaption><span><span class="v-badge">Option C</span><span class="label">Dense</span></span><span class="meta">maximum info per screen</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        Rank A, B, C by which one you'd open most often. Plus: when you pitch a brand, do you send the full roster or a curated subset? If curated, typical size?
+      </div>
+    </section>
+
+    <section>
+      <h2>Creator detail</h2>
+      <p class="section-note">The internal view of any one creator on your roster. Stats, deliverables, performance, notes.</p>
+      <div class="solo-grid">
+        <figure>
+          <img src="./02_CoreScreens_Creator.png" alt="Creator detail page" />
+          <figcaption><span class="label">Creator detail</span><span class="meta">desktop</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        What's the one piece of info you'd check most often on this page? Do you take private notes per creator today, and if so, freeform or threaded?
+      </div>
+    </section>
+
+    <section>
+      <h2>Assignment drawer</h2>
+      <p class="section-note">How you assign a deliverable to one or more creators. Campaign, brand, brief, due date, all in a single drawer.</p>
+      <div class="solo-grid">
+        <figure>
+          <img src="./02_CoreScreens_Assignment.png" alt="Assignment drawer" />
+          <figcaption><span class="label">Assignment drawer</span><span class="meta">desktop</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        Walk us through your last brand assignment. What did you have to type, paste, or attach? What would have been useful to pre-fill?
+      </div>
+    </section>
+
+    <section>
+      <h2>Campaign view</h2>
+      <p class="section-note">All the deliverables tied to one campaign, in one place. Who's assigned, what's due, what's posted.</p>
+      <div class="solo-grid">
+        <figure>
+          <img src="./02_CoreScreens_Campaign.png" alt="Campaign view" />
+          <figcaption><span class="label">Campaign view</span><span class="meta">desktop</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        How many active campaigns do you typically have running at once? When a brand asks for a campaign report, what numbers do they want to see?
+      </div>
+    </section>
+
+    <section>
+      <h2>KitScore visual</h2>
+      <p class="section-note">How we show a creator's score across your roster. Three visual approaches, three different tradeoffs. Rank them by which gives brands the right impression of your roster's quality.</p>
+      <div class="triple-grid">
+        <figure>
+          <img src="./03_KitScore_Visual_1_Number_Bar.png" alt="KitScore as number plus bar" />
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Number + bar</span></span><span class="meta">precise, scannable</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./03_KitScore_Visual_2_Ring.png" alt="KitScore as ring" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Ring</span></span><span class="meta">visual, premium</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./03_KitScore_Visual_3_Tier_Letter.png" alt="KitScore as tier letter" />
+          <figcaption><span><span class="v-badge">Option C</span><span class="label">Tier letter</span></span><span class="meta">simple, lossy</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        Rank A, B, C. Which makes brands trust the number? Which makes creators feel motivated by it?
+      </div>
+    </section>
+
+    <section>
+      <h2>Navigation</h2>
+      <p class="section-note">How you move around the agency dashboard. Three patterns. Rank them by what feels most natural for how you actually work.</p>
+      <div class="triple-grid">
+        <figure>
+          <img src="./04_Navigation_1_Left_Default.png" alt="Left sidebar navigation" />
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Left sidebar</span></span><span class="meta">default</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./04_Navigation_2_Top_Nav.png" alt="Top navigation" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Top nav</span></span><span class="meta">classic web</span></figcaption>
+        </figure>
+        <figure>
+          <img src="./04_Navigation_3_Command_Bar.png" alt="Command bar navigation" />
+          <figcaption><span><span class="v-badge">Option C</span><span class="label">Command bar</span></span><span class="meta">keyboard-first</span></figcaption>
+        </figure>
+      </div>
+      <div class="ask">
+        <span class="label">Ask</span>
+        Rank A, B, C. Where do you spend most of your screen time today: in a single tool's left nav, in browser tabs across many tools, or in a command palette like Notion / Linear / Superhuman?
+      </div>
+    </section>
+
+    <section>
+      <h2>The big questions</h2>
+      <p class="section-note">Three questions that drive the whole roadmap. Take your time.</p>
+      <div class="ask">
+        <span class="label">Q1 · Replacement</span>
+        What would have to be true on June 15 for you to confidently retire your Roster.io account? List the gates.
+      </div>
+      <div class="ask">
+        <span class="label">Q2 · The disappearance test</span>
+        If SPCTR disappeared tomorrow and you couldn't use it anymore, would you be very disappointed, somewhat disappointed, or not disappointed?
+      </div>
+      <div class="ask">
+        <span class="label">Q3 · The one-line pitch</span>
+        If you were telling another agency owner about SPCTR right now, in one sentence, what would you say?
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

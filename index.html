@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPCTR // Creator Portal — May 19 Pilot Session Mockups</title>
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --panel: #111111;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #8a8a8a;
+      --accent: #ffd400;
+      --green: #4ade80;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+    .mono {
+      font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+    .container { max-width: 1400px; margin: 0 auto; padding: 32px 24px 96px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
+    .eyebrow { color: var(--muted); text-transform: uppercase; font-size: 11px; letter-spacing: 0.12em; }
+    h1 { font-size: 32px; margin: 8px 0 4px; font-weight: 600; }
+    .subtitle { color: var(--muted); font-size: 15px; }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+    }
+    section { margin-bottom: 56px; }
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--muted); margin: 0 0 16px; }
+    h2 .count { color: var(--text); margin-left: 8px; }
+    .desktop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(540px, 1fr));
+      gap: 24px;
+    }
+    .mobile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 320px));
+      gap: 24px;
+      justify-content: start;
+    }
+    figure {
+      margin: 0;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #050505;
+    }
+    figcaption {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    figcaption .label { font-size: 14px; }
+    figcaption .meta { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace; }
+    .empty {
+      border: 1px dashed var(--border);
+      padding: 32px;
+      text-align: center;
+      color: var(--muted);
+      border-radius: 6px;
+    }
+    .empty .mono { color: var(--text); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow mono">// SPCTR — CREATOR PORTAL — MAY 19 PILOT SESSION</div>
+      <h1>Redesigned Creator App, walkthrough mockups</h1>
+      <div class="subtitle">For the 5-hour pilot creator session, May 19. <span class="pill">AMPLIFIED IM</span> agency-creator-first IA.</div>
+    </header>
+
+    <section>
+      <h2>Desktop, the redesigned 6-tab IA <span class="count mono">6 screens</span></h2>
+      <div class="desktop-grid">
+        <figure>
+          <img src="desktop/01-calendar.png" alt="Desktop Calendar tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/01-calendar.png</div><div>Drop your Calendar mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Calendar</span><span class="meta">S1 — week view, agency-vs-personal</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/02-deliverables.png" alt="Desktop Deliverables tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/02-deliverables.png</div><div>Drop your Deliverables mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Deliverables</span><span class="meta">S2 — replaces Slate, briefs central</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/03-coach.png" alt="Desktop Coach tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/03-coach.png</div><div>Drop your Coach mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Coach</span><span class="meta">S3 — absorbs Idea-gen + Briefing</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/04-analytics.png" alt="Desktop Analytics tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/04-analytics.png</div><div>Drop your Analytics mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Analytics</span><span class="meta">S4 — replaces /feedback page</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/05-media-kit.png" alt="Desktop Media Kit tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/05-media-kit.png</div><div>Drop your Media Kit mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Media Kit</span><span class="meta">S5 — NEW, public shareable</span></figcaption>
+        </figure>
+        <figure>
+          <img src="desktop/06-challenges.png" alt="Desktop Challenges tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>desktop/06-challenges.png</div><div>Drop your Challenges mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Challenges</span><span class="meta">S6 — kept from pilot</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mobile, compressed 3-tab bottom bar <span class="count mono">3 screens</span></h2>
+      <div class="mobile-grid">
+        <figure>
+          <img src="mobile/01-calendar.png" alt="Mobile Calendar tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>mobile/01-calendar.png</div><div>Drop your mobile Calendar mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Calendar</span><span class="meta">📅 mobile</span></figcaption>
+        </figure>
+        <figure>
+          <img src="mobile/02-coach.png" alt="Mobile Coach tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>mobile/02-coach.png</div><div>Drop your mobile Coach mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Coach</span><span class="meta">💬 mobile</span></figcaption>
+        </figure>
+        <figure>
+          <img src="mobile/03-briefs.png" alt="Mobile Briefs (Deliverables) tab" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>mobile/03-briefs.png</div><div>Drop your mobile Briefs mockup PNG here.</div></div>'" />
+          <figcaption><span class="label">Briefs</span><span class="meta">📋 mobile, replaces Deliverables</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Phase 3 foil, Calendar home-tab alternatives (shotgun output) <span class="count mono">3 variants</span></h2>
+      <div class="desktop-grid">
+        <figure>
+          <img src="foil/variant-A.png" alt="Foil Variant A, Deliverables-first home" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>foil/variant-A.png</div><div>Generated by /design-shotgun after OpenAI org verification.</div></div>'" />
+          <figcaption><span class="label">Variant A, Deliverables-first home</span><span class="meta">🥇 — for Phase 3 Part B vote</span></figcaption>
+        </figure>
+        <figure>
+          <img src="foil/variant-B.png" alt="Foil Variant B, Coach-first home" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>foil/variant-B.png</div><div>Generated by /design-shotgun after OpenAI org verification.</div></div>'" />
+          <figcaption><span class="label">Variant B, Coach-first home</span><span class="meta">🥈 — for Phase 3 Part B vote</span></figcaption>
+        </figure>
+        <figure>
+          <img src="foil/variant-C.png" alt="Foil Variant C, KPI-first home" onerror="this.parentElement.outerHTML='<div class=&quot;empty&quot;><div class=&quot;mono&quot;>foil/variant-C.png</div><div>Generated by /design-shotgun after OpenAI org verification.</div></div>'" />
+          <figcaption><span class="label">Variant C, KPI-first home</span><span class="meta">🥉 — for Phase 3 Part B vote</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <footer>
+      <div class="mono">// PILOT SESSION — MAY 19 2026 — POWERED BY SPCTR</div>
+      <div style="margin-top: 8px;">Drop static PNGs into the matching subfolders (<code>desktop/</code>, <code>mobile/</code>, <code>foil/</code>) and the gallery picks them up automatically. Push to GitHub, enable Pages on the main branch, share the URL in <code>#may19-session-notes</code>.</div>
+    </footer>
+  </div>
+</body>
+</html>

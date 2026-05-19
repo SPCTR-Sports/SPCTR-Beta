@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SPCTR // Creator Portal — May 19 Pilot Session Mockups</title>
+  <title>SPCTR // Creator Portal</title>
   <style>
     :root {
       --bg: #0F0F23;
@@ -32,7 +32,7 @@
     header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
     .eyebrow { color: var(--muted); text-transform: uppercase; font-size: 11px; letter-spacing: 0.12em; }
     h1 { font-size: 32px; margin: 8px 0 4px; font-weight: 700; }
-    .subtitle { color: var(--muted); font-size: 15px; }
+    .subtitle { color: var(--muted); font-size: 15px; max-width: 720px; }
     .pill {
       display: inline-block;
       padding: 4px 10px;
@@ -45,8 +45,7 @@
       font-family: "JetBrains Mono", ui-monospace, monospace;
     }
     section { margin-bottom: 56px; }
-    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--muted); margin: 0 0 4px; font-weight: 600; }
-    h2 .count { color: var(--text); margin-left: 8px; font-weight: 400; }
+    h2 { font-size: 18px; color: var(--text); margin: 0 0 6px; font-weight: 600; }
     .section-note { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
     .pair-grid {
       display: grid;
@@ -99,14 +98,6 @@
       font-family: "JetBrains Mono", ui-monospace, monospace;
       margin-right: 6px;
     }
-    .v-badge.gold { border-color: var(--gold); color: var(--gold); }
-    .v-badge.rose { border-color: var(--rose); color: var(--rose); }
-    footer {
-      border-top: 1px solid var(--border);
-      padding-top: 20px;
-      color: var(--muted);
-      font-size: 12px;
-    }
     a { color: var(--violet); text-decoration: none; }
     a:hover { text-decoration: underline; }
     @media (max-width: 1100px) {
@@ -117,137 +108,140 @@
 <body>
   <div class="container">
     <header>
-      <div class="eyebrow mono">// SPCTR — CREATOR PORTAL — MAY 19 PILOT SESSION</div>
-      <h1>Redesigned Creator App, walkthrough mockups</h1>
-      <div class="subtitle">For the 5-hour pilot creator session, May 19. <span class="pill">AMPLIFIED IM</span> agency-creator-first IA. Side-by-side pairs where two versions exist for the Phase 3 vote.</div>
+      <div class="eyebrow mono">// SPCTR · CREATOR PORTAL</div>
+      <h1>Coming next</h1>
+      <div class="subtitle">A first look at the new SPCTR creator portal. Some screens have two options, take a look at both and tell us which one feels right.</div>
     </header>
 
     <section>
-      <h2>S1, Calendar <span class="count mono">2 versions — current week-view vs Coach-first alternative</span></h2>
-      <p class="section-note">Phase 2 walkthrough screen + Phase 3 Part B foil vote. Creators rank "which would you want to land on Monday morning."</p>
+      <h2>Calendar</h2>
+      <p class="section-note">Your week, at a glance. Agency briefs color-coded against your personal events.</p>
       <div class="pair-grid">
         <figure>
           <img src="desktop/01-calendar-week.png" alt="Calendar week view" />
-          <figcaption><span><span class="v-badge">V1</span><span class="label">Calendar, week view</span></span><span class="meta">current home tab</span></figcaption>
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Week view</span></span><span class="meta">desktop</span></figcaption>
         </figure>
         <figure>
-          <img src="desktop/01-calendar-good-morning.png" alt="Coach-first home alternative" />
-          <figcaption><span><span class="v-badge gold">V2</span><span class="label">"Good morning, Parker" alternative</span></span><span class="meta">Phase 3 foil</span></figcaption>
+          <img src="desktop/01-calendar-good-morning.png" alt="Good morning home view" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">"Good morning" home</span></span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>S2, Deliverables <span class="count mono">2 versions</span></h2>
-      <p class="section-note">Biggest IA cut to validate, briefs centerstage (was Slate, locked-by-default in pilot).</p>
+      <h2>Deliverables</h2>
+      <p class="section-note">Brand briefs in one place. Grouped by campaign, sorted by what's due.</p>
       <div class="pair-grid">
         <figure>
           <img src="desktop/02-deliverables-list.png" alt="Deliverables list view" />
-          <figcaption><span><span class="v-badge">V1</span><span class="label">Deliverables, brand-grouped list</span></span><span class="meta">original layout</span></figcaption>
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Campaign list</span></span><span class="meta">desktop</span></figcaption>
         </figure>
         <figure>
-          <img src="desktop/02-deliverables-your-briefs.png" alt="Your briefs alternative" />
-          <figcaption><span><span class="v-badge gold">V2</span><span class="label">"Your briefs" alternative</span></span><span class="meta">compact + Open in Coach</span></figcaption>
+          <img src="desktop/02-deliverables-your-briefs.png" alt="Your briefs compact view" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Your briefs, compact</span></span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>S3, Coach <span class="count mono">2 versions — both include the 6 action cards (Plan series / Draft pitch / Get idea / Upload for AI feedback / Why underperformed / What to post Friday)</span></h2>
-      <p class="section-note">Highest-leverage screen tomorrow. Shows Idea-gen + Series + Plan + AI-feedback-tool absorbed into Coach as buttons.</p>
+      <h2>Coach</h2>
+      <p class="section-note">Your AI coach, with quick-action cards on the left for the things you do most: plan a series, draft a brand pitch, get an idea from your top format, upload your last video for feedback, and more.</p>
       <div class="pair-grid">
         <figure>
-          <img src="desktop/03-coach-v1.png" alt="Coach v1" />
-          <figcaption><span><span class="v-badge">V1</span><span class="label">Coach, chat-led layout</span></span><span class="meta">action cards in left sidebar</span></figcaption>
+          <img src="desktop/03-coach-v1.png" alt="Coach option A" />
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Coach</span></span><span class="meta">desktop</span></figcaption>
         </figure>
         <figure>
-          <img src="desktop/03-coach-v2.png" alt="Coach v2" />
-          <figcaption><span><span class="v-badge gold">V2</span><span class="label">Coach, SPCTR Coach branded</span></span><span class="meta">named header treatment</span></figcaption>
+          <img src="desktop/03-coach-v2.png" alt="Coach option B" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Coach, alternate header</span></span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>S4, Analytics <span class="count mono">2 versions — standard violet/gold vs cyan exploration</span></h2>
-      <p class="section-note">Replaces /feedback page. 7.4 visits/user/month, surprise habit-formation surface. The cyan variant is off-brand per DESIGN.md, included as exploration.</p>
+      <h2>Analytics</h2>
+      <p class="section-note">Your cross-platform performance, with what's working at the top.</p>
       <div class="pair-grid">
         <figure>
-          <img src="desktop/04-analytics-standard.png" alt="Analytics standard" />
-          <figcaption><span><span class="v-badge">V1</span><span class="label">Analytics, standard</span></span><span class="meta">violet + gold, DESIGN.md compliant</span></figcaption>
+          <img src="desktop/04-analytics-standard.png" alt="Analytics option A" />
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Analytics</span></span><span class="meta">desktop</span></figcaption>
         </figure>
         <figure>
-          <img src="desktop/04-analytics-cyan.png" alt="Analytics cyan exploration" />
-          <figcaption><span><span class="v-badge rose">V2</span><span class="label">Analytics, cyan accent</span></span><span class="meta">off-brand exploration</span></figcaption>
+          <img src="desktop/04-analytics-cyan.png" alt="Analytics option B" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Analytics, alternate accent</span></span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>S5, Media Kit <span class="count mono">2 versions — public profile vs admin-edit view</span></h2>
-      <p class="section-note">NEW surface, public shareable, KitScore-led, agency-routed booking.</p>
+      <h2>Media kit</h2>
+      <p class="section-note">Your public-facing creator profile. Share a link, brands see your stats, your past work, and how to book you.</p>
       <div class="pair-grid">
         <figure>
-          <img src="desktop/05-media-kit-standard.png" alt="Media kit standard" />
-          <figcaption><span><span class="v-badge">V1</span><span class="label">Media kit, section-toggle view</span></span><span class="meta">admin-edit layout</span></figcaption>
+          <img src="desktop/05-media-kit-standard.png" alt="Media kit option A" />
+          <figcaption><span><span class="v-badge">Option A</span><span class="label">Media kit</span></span><span class="meta">desktop</span></figcaption>
         </figure>
         <figure>
-          <img src="desktop/05-media-kit-yourkit.png" alt="Your kit alternative" />
-          <figcaption><span><span class="v-badge gold">V2</span><span class="label">"Your kit" with audience profile</span></span><span class="meta">S-TIER tag + content pillars + audience</span></figcaption>
+          <img src="desktop/05-media-kit-yourkit.png" alt="Media kit option B" />
+          <figcaption><span><span class="v-badge">Option B</span><span class="label">Your kit, with audience</span></span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>For the /me redistribution question <span class="count mono">2 standalone screens</span></h2>
-      <p class="section-note">If streak/XP move to the top bar and settings/identity-memory move to an avatar dropdown, the /me page goes away. These two test that distribution.</p>
+      <h2>Profile</h2>
+      <p class="section-note">Your streak, segment, audience, and how the coach knows you.</p>
+      <div class="narrow-grid">
+        <figure>
+          <img src="mobile/04-me-redesigned.png" alt="Profile mobile" />
+          <figcaption><span class="label">Profile</span><span class="meta">mobile</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Challenges</h2>
+      <p class="section-note">A weekly focus to build a specific skill, plus longer-running challenges and the AI feedback tool.</p>
+      <div class="narrow-grid">
+        <figure>
+          <img src="mobile/05-challenges-redesigned.png" alt="Challenges mobile" />
+          <figcaption><span class="label">Challenges</span><span class="meta">mobile</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Top bar</h2>
+      <p class="section-note">An idea we're testing, your streak, segment, and XP always visible at the top of every screen.</p>
       <div class="solo-grid">
         <figure>
-          <img src="desktop/06-top-bar-widget.png" alt="Top bar with streak and segment widget" />
-          <figcaption><span class="label">Top bar, streak + MOMENTUM gradient + 120 XP to IDENTITY</span><span class="meta">always-visible header strip</span></figcaption>
-        </figure>
-        <figure>
-          <img src="desktop/07-avatar-dropdown.png" alt="Avatar dropdown menu" />
-          <figcaption><span class="label">Avatar dropdown, Account + Workspace + Support</span><span class="meta">replaces /me as a tab</span></figcaption>
+          <img src="desktop/06-top-bar-widget.png" alt="Top bar with streak and segment" />
+          <figcaption><span class="label">Top bar with streak + segment</span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>S6, Challenges redesigned (mobile) <span class="count mono">/learning replacement, restructured around weekly drill + step-progress challenge + tools</span></h2>
-      <p class="section-note">Pilot /learning had 19 unique users, mostly for the AI feedback tool. Pilot /challenges had only 3 users. The redesign keeps both inside one focused surface, organized around: Weekly Focus drill → active Challenge with step progress → Tools (AI feedback) → past analyses. Mobile-first.</p>
-      <div class="narrow-grid">
+      <h2>Account menu</h2>
+      <p class="section-note">Your account settings and the things SPCTR knows about you, in one quick menu.</p>
+      <div class="solo-grid">
         <figure>
-          <img src="mobile/05-challenges-redesigned.png" alt="Challenges / learning redesigned mobile" />
-          <figcaption><span class="label">Challenges, redesigned mobile</span><span class="meta">Weekly Focus + Challenge + Tools</span></figcaption>
+          <img src="desktop/07-avatar-dropdown.png" alt="Account dropdown" />
+          <figcaption><span class="label">Account menu</span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
 
     <section>
-      <h2>S7, /me redesigned (mobile) <span class="count mono">load-bearing landing-page question</span></h2>
-      <p class="section-note">Pilot /me was second-highest traffic (24 users, 6.5 visits/user/month), likely inflated by being the post-login default landing page. The redesign keeps streak/segment/XP on /me (vs moving to top bar) AND keeps settings on /me (vs moving to avatar dropdown), but reorganizes identity memory into clean YOUR AUDIENCE / HOW I COACH YOU / FROM YOUR CHALLENGES sections. Mobile-first.</p>
+      <h2>Calendar sync</h2>
+      <p class="section-note">Connect Google, Outlook, Apple, or Notion. Agency briefs auto-appear, your personal events stay private.</p>
       <div class="narrow-grid">
         <figure>
-          <img src="mobile/04-me-redesigned.png" alt="Me page redesigned mobile" />
-          <figcaption><span class="label">/me, redesigned mobile</span><span class="meta">audience + coaching + settings, organized</span></figcaption>
+          <img src="desktop/98-calendar-sync-modal.png" alt="Calendar sync modal" />
+          <figcaption><span class="label">Connect your calendars</span><span class="meta">desktop</span></figcaption>
         </figure>
       </div>
     </section>
-
-    <section>
-      <h2>Supporting screens <span class="count mono">1 detail</span></h2>
-      <div class="narrow-grid">
-        <figure>
-          <img src="desktop/98-calendar-sync-modal.png" alt="Calendar sync connect modal" />
-          <figcaption><span class="label">Calendar sync, connect modal</span><span class="meta">Google / Outlook / Apple / Notion</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <footer>
-      <div class="mono">// PILOT SESSION — MAY 19 2026 — POWERED BY SPCTR</div>
-      <div style="margin-top: 8px;">Mockups generated in Claude Design following the SPCTR design system in newco/strategy/_design-prompts/DESIGN.md. Hosted via GitHub Pages from SPCTR-Sports/SPCTR-Beta.</div>
-    </footer>
   </div>
 </body>
 </html>
